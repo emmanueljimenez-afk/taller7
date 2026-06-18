@@ -1,0 +1,222 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #1a1d29;
+    color: #ffffff;
+}
+
+.encabezado {
+    background: linear-gradient(90deg, #4ad6c8, #b9f24a);
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.encabezado h1 {
+    color: #1a1d29;
+    font-size: 2.2rem;
+}
+
+.encabezado .resalte {
+    font-weight: 800;
+}
+
+.encabezado p {
+    color: #2a2d3a;
+    margin-top: 5px;
+}
+
+.boton-volver {
+    display: inline-block;
+    margin-top: 15px;
+    background-color: #b9f24a;
+    color: #1a1d29;
+    padding: 8px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contenedor {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.barra-busqueda {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.barra-busqueda input,
+.barra-busqueda select {
+    flex: 1;
+    min-width: 150px;
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    background-color: #2a2d3a;
+    color: #ffffff;
+}
+
+.barra-busqueda button {
+    background-color: #b9f24a;
+    color: #1a1d29;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.lista-personajes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.tarjeta-personaje {
+    background-color: #2a2d3a;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.tarjeta-personaje img {
+    width: 100%;
+    display: block;
+}
+
+.tarjeta-personaje .info {
+    padding: 15px;
+}
+
+.tarjeta-personaje h3 {
+    color: #b9f24a;
+    margin-bottom: 10px;
+}
+
+.tarjeta-personaje p {
+    font-size: 0.85rem;
+    margin-bottom: 4px;
+}
+
+.tarjeta-personaje .boton-detalle {
+    display: inline-block;
+    margin-top: 10px;
+    background-color: #b9f24a;
+    color: #1a1d29;
+    padding: 6px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.85rem;
+}
+
+.detalle-personaje {
+    display: flex;
+    gap: 25px;
+    background-color: #2a2d3a;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.detalle-personaje img {
+    width: 220px;
+    border-radius: 8px;
+}
+
+.detalle-personaje .info-personaje {
+    flex: 1;
+    min-width: 250px;
+}
+
+.detalle-personaje h2 {
+    color: #b9f24a;
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.grid-datos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.dato {
+    background-color: #1a1d29;
+    border-radius: 6px;
+    padding: 10px 12px;
+}
+
+.dato .etiqueta {
+    display: block;
+    font-size: 0.8rem;
+    color: #9aa0b0;
+    margin-bottom: 4px;
+}
+
+.dato .valor {
+    font-weight: bold;
+}
+
+.episodios {
+    margin-top: 30px;
+}
+
+.episodios h2 {
+    color: #b9f24a;
+    margin-bottom: 15px;
+}
+
+.lista-episodios {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.tarjeta-episodio {
+    background-color: #2a2d3a;
+    border-radius: 8px;
+    padding: 12px 15px;
+}
+
+.tarjeta-episodio h4 {
+    color: #4ad6c8;
+    margin-bottom: 8px;
+}
+
+.tarjeta-episodio p {
+    font-size: 0.85rem;
+    margin-bottom: 3px;
+}
+
+@media (max-width: 1000px) {
+    .lista-personajes {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .lista-episodios {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .lista-personajes {
+        grid-template-columns: 1fr;
+    }
+    .lista-episodios {
+        grid-template-columns: 1fr;
+    }
+    .detalle-personaje {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}
